@@ -1,5 +1,5 @@
 * [User](User)
 * [Role](Role)
-* [Access Code](Access-code)
+* [Access code](Access-code)
 * [Securable entity](Securable-entity)
 * [Request](Request)

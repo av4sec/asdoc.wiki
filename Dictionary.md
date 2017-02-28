@@ -1,4 +1,4 @@
-* [User](../User)
+* [User](User)
 * [Role](../Role)
 * [Access Code](../Acode)
 * [Securable entity](../Entity)

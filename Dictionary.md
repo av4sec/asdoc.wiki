@@ -1,5 +1,3 @@
-# Dictionary
-
 * [User](../User)
 * [Role](../Role)
 * [Access Code](../Acode)

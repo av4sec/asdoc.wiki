@@ -3,7 +3,7 @@
  * [User](User)
  * [Role](Role)
  * [Access code](Access-code)
- * [Securable entity](Securable-entity)
+ * [Securable element](Securable-element)
  * [Request](Request)
 * Use cases
  * Security team

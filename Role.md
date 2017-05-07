@@ -3,13 +3,19 @@
 ```json
 [  
   {  
-    "id":"58f132f13e6240f409350bfd",
+    "id":"590f3ee6c9e77c0005025752",
     "extid":11,
     "curr":{  
       "charid":"role_1",
       "name":"Role 1",
       "version":1,
+      "parent":[  
+
+      ],
       "acode":[  
+
+      ],
+      "element":[  
 
       ]
     },
@@ -18,13 +24,19 @@
     ]
   },
   {  
-    "id":"58f132f13e6240f409350bfe",
+    "id":"590f3ee6c9e77c0005025753",
     "extid":12,
     "curr":{  
       "charid":"role_2",
       "name":"Role 2",
       "version":1,
+      "parent":[  
+
+      ],
       "acode":[  
+
+      ],
+      "element":[  
 
       ]
     },
@@ -33,13 +45,19 @@
     ]
   },
   {  
-    "id":"58f132f13e6240f409350bff",
+    "id":"590f3ee6c9e77c0005025754",
     "extid":13,
     "curr":{  
       "charid":"role_3",
       "name":"Role 3",
       "version":1,
+      "parent":[  
+
+      ],
       "acode":[  
+
+      ],
+      "element":[  
 
       ]
     },
@@ -48,37 +66,23 @@
     ]
   },
   {  
-    "id":"58f132f13e6240f409350c00",
+    "id":"590f3ee6c9e77c0005025755",
     "extid":14,
     "curr":{  
       "charid":"role_4",
       "name":"Role 4",
       "version":1,
+      "parent":[  
+        "590f3ee6c9e77c0005025752"
+      ],
       "acode":[  
-        {  
-          "id":"58f132f13e6240f409350c01",
-          "extid":101,
-          "curr":{  
-            "charid":"acode_1",
-            "name":"Acode 1",
-            "version":1
-          },
-          "hist":[  
-
-          ]
-        },
-        {  
-          "id":"58f132f13e6240f409350c02",
-          "extid":102,
-          "curr":{  
-            "charid":"acode_2",
-            "name":"Acode 2",
-            "version":1
-          },
-          "hist":[  
-
-          ]
-        }
+        "590f3ee6c9e77c0005025756",
+        "590f3ee6c9e77c0005025757",
+        "590f3ee6c9e77c0005025758"
+      ],
+      "element":[  
+        "590f3ee6c9e77c000502575c",
+        "590f3ee6c9e77c000502575d"
       ]
     },
     "hist":[  

@@ -3,7 +3,7 @@
 ```json
 [  
   {  
-    "id":"58f266323e624003c08d6d0c",
+    "id":"590f3ee6c9e77c000502575a",
     "extid":1001,
     "curr":{  
       "charid":"wfc_1",
@@ -11,6 +11,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -19,7 +22,7 @@
     "type":"Wfc"
   },
   {  
-    "id":"58f266323e624003c08d6d0d",
+    "id":"590f3ee6c9e77c000502575b",
     "extid":1002,
     "curr":{  
       "charid":"wfc_2",
@@ -27,6 +30,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -35,37 +41,18 @@
     "type":"Wfc"
   },
   {  
-    "id":"58f266323e624003c08d6d0e",
+    "id":"590f3ee6c9e77c000502575c",
     "extid":1003,
     "curr":{  
       "charid":"wfc_3",
       "name":"Wfc 3",
       "version":1,
       "acode":[  
-        {  
-          "id":"58f266323e624003c08d6d08",
-          "extid":101,
-          "curr":{  
-            "charid":"acode_1",
-            "name":"Acode 1",
-            "version":1
-          },
-          "hist":[  
-
-          ]
-        },
-        {  
-          "id":"58f266323e624003c08d6d0a",
-          "extid":103,
-          "curr":{  
-            "charid":"acode_3",
-            "name":"Acode 3",
-            "version":1
-          },
-          "hist":[  
-
-          ]
-        }
+        "590f3ee6c9e77c0005025756",
+        "590f3ee6c9e77c0005025758"
+      ],
+      "role":[  
+        "590f3ee6c9e77c0005025755"
       ]
     },
     "hist":[  
@@ -74,37 +61,18 @@
     "type":"Wfc"
   },
   {  
-    "id":"58f266323e624003c08d6d0f",
+    "id":"590f3ee6c9e77c000502575d",
     "extid":1004,
     "curr":{  
       "charid":"wfc_4",
       "name":"Wfc 4",
       "version":1,
       "acode":[  
-        {  
-          "id":"58f266323e624003c08d6d09",
-          "extid":102,
-          "curr":{  
-            "charid":"acode_2",
-            "name":"Acode 2",
-            "version":1
-          },
-          "hist":[  
-
-          ]
-        },
-        {  
-          "id":"58f266323e624003c08d6d0b",
-          "extid":104,
-          "curr":{  
-            "charid":"acode_4",
-            "name":"Acode 4",
-            "version":1
-          },
-          "hist":[  
-
-          ]
-        }
+        "590f3ee6c9e77c0005025757",
+        "590f3ee6c9e77c0005025758"
+      ],
+      "role":[  
+        "590f3ee6c9e77c0005025755"
       ]
     },
     "hist":[  
@@ -113,7 +81,7 @@
     "type":"Wfc"
   },
   {  
-    "id":"58f266323e624003c08d6d10",
+    "id":"590f3ee6c9e77c000502575e",
     "extid":1005,
     "curr":{  
       "charid":"task_1",
@@ -121,6 +89,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -129,7 +100,7 @@
     "type":"Task"
   },
   {  
-    "id":"58f266323e624003c08d6d11",
+    "id":"590f3ee6c9e77c000502575f",
     "extid":1006,
     "curr":{  
       "charid":"task_2",
@@ -137,6 +108,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -145,7 +119,7 @@
     "type":"Task"
   },
   {  
-    "id":"58f266323e624003c08d6d12",
+    "id":"590f3ee6c9e77c0005025760",
     "extid":1007,
     "curr":{  
       "charid":"task_3",
@@ -153,6 +127,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -161,7 +138,7 @@
     "type":"Task"
   },
   {  
-    "id":"58f266323e624003c08d6d13",
+    "id":"590f3ee6c9e77c0005025761",
     "extid":1008,
     "curr":{  
       "charid":"ctx_1",
@@ -169,6 +146,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -177,7 +157,7 @@
     "type":"Ctx"
   },
   {  
-    "id":"58f266323e624003c08d6d14",
+    "id":"590f3ee6c9e77c0005025762",
     "extid":1009,
     "curr":{  
       "charid":"ctx_2",
@@ -185,6 +165,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -193,7 +176,7 @@
     "type":"Ctx"
   },
   {  
-    "id":"58f266323e624003c08d6d15",
+    "id":"590f3ee6c9e77c0005025763",
     "extid":1010,
     "curr":{  
       "charid":"ctx_3",
@@ -201,6 +184,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -209,7 +195,7 @@
     "type":"Ctx"
   },
   {  
-    "id":"58f266323e624003c08d6d16",
+    "id":"590f3ee6c9e77c0005025764",
     "extid":1011,
     "curr":{  
       "charid":"ctx_4",
@@ -217,6 +203,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -225,7 +214,7 @@
     "type":"Ctx"
   },
   {  
-    "id":"58f266323e624003c08d6d17",
+    "id":"590f3ee6c9e77c0005025765",
     "extid":1012,
     "curr":{  
       "charid":"appl_1",
@@ -233,6 +222,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -241,7 +233,7 @@
     "type":"Appl"
   },
   {  
-    "id":"58f266323e624003c08d6d18",
+    "id":"590f3ee6c9e77c0005025766",
     "extid":1013,
     "curr":{  
       "charid":"appl_2",
@@ -249,6 +241,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -257,7 +252,7 @@
     "type":"Appl"
   },
   {  
-    "id":"58f266323e624003c08d6d19",
+    "id":"590f3ee6c9e77c0005025767",
     "extid":1014,
     "curr":{  
       "charid":"mtyp_2",
@@ -265,6 +260,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -273,7 +271,7 @@
     "type":"Mtyp"
   },
   {  
-    "id":"58f266323e624003c08d6d1a",
+    "id":"590f3ee6c9e77c0005025768",
     "extid":1015,
     "curr":{  
       "charid":"mtyp_3",
@@ -281,6 +279,9 @@
       "version":1,
       "acode":[  
 
+      ],
+      "role":[  
+
       ]
     },
     "hist":[  
@@ -289,13 +290,16 @@
     "type":"Mtyp"
   },
   {  
-    "id":"58f266323e624003c08d6d1b",
+    "id":"590f3ee6c9e77c0005025769",
     "extid":1016,
     "curr":{  
       "charid":"mtyp_4",
       "name":"Mtyp 4",
       "version":1,
       "acode":[  
+
+      ],
+      "role":[  
 
       ]
     },
